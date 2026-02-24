@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucille — Your AI Assistant via Text Message</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #1a1a2e;
+            background: #fafafa;
+            line-height: 1.6;
+        }
+        .hero {
+            background: linear-gradient(135deg, #e8835a 0%, #d45d7a 50%, #8e5aad 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 16px; letter-spacing: -1px; }
+        .hero .tagline { font-size: 1.4rem; opacity: 0.92; margin-bottom: 32px; }
+        .hero .cta {
+            display: inline-block;
+            background: white;
+            color: #d45d7a;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.15s;
+        }
+        .hero .cta:hover { transform: scale(1.04); }
+        .section { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
+        .section h2 { font-size: 2rem; margin-bottom: 24px; color: #1a1a2e; }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 32px;
+            margin-top: 32px;
+        }
+        .feature { text-align: center; }
+        .feature .icon { font-size: 2.5rem; margin-bottom: 12px; }
+        .feature h3 { margin-bottom: 8px; }
+        .feature p { color: #555; font-size: 0.95rem; }
+        .how-it-works ol {
+            list-style: none;
+            counter-reset: steps;
+        }
+        .how-it-works li {
+            counter-increment: steps;
+            padding: 16px 0;
+            padding-left: 48px;
+            position: relative;
+            border-bottom: 1px solid #eee;
+        }
+        .how-it-works li::before {
+            content: counter(steps);
+            position: absolute;
+            left: 0;
+            width: 32px;
+            height: 32px;
+            background: #d45d7a;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .privacy-box {
+            background: #fef3e8;
+            border-left: 4px solid #e8835a;
+            padding: 24px;
+            border-radius: 8px;
+            margin-top: 24px;
+        }
+        .pricing {
+            background: #f3eef8;
+            border-radius: 12px;
+            padding: 40px 24px;
+            text-align: center;
+            margin-top: 24px;
+        }
+        .pricing .price { font-size: 2.2rem; font-weight: 700; color: #8e5aad; }
+        .pricing .note { color: #777; margin-top: 8px; }
+        footer {
+            background: #1a1a2e;
+            color: #aaa;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer a { color: #e8835a; text-decoration: none; }
+        footer nav { margin-bottom: 16px; }
+        footer nav a { margin: 0 12px; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>💡 Lucille</h1>
+        <p class="tagline">Your AI assistant, one text away.<br>No app. No login. Just send a message.</p>
+        <a href="#how" class="cta">See How It Works</a>
+    </div>
+
+    <div class="section">
+        <h2>Why Lucille?</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="icon">💬</div>
+                <h3>Text &amp; Go</h3>
+                <p>No downloads. No accounts. Text a number from any phone and get help instantly.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🔒</div>
+                <h3>Your Privacy, Period</h3>
+                <p>Your conversations are processed on private hardware — never sent to big tech cloud servers.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🧠</div>
+                <h3>Genuinely Helpful</h3>
+                <p>Ask anything — recipes, reminders, trivia, advice. Lucille remembers your conversation and gives thoughtful answers.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">👵</div>
+                <h3>For Everyone</h3>
+                <p>Designed for real people — not just techies. If you can text, you can use Lucille.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section how-it-works" id="how">
+        <h2>How It Works</h2>
+        <ol>
+            <li><strong>Text our number</strong> — Say hello, ask a question, or just start talking.</li>
+            <li><strong>Get a reply</strong> — Lucille responds in seconds with helpful, human-like answers.</li>
+            <li><strong>Keep chatting</strong> — She remembers context, so the conversation flows naturally.</li>
+            <li><strong>You're in control</strong> — Text STOP anytime to pause. Text DELETE MY DATA to erase everything.</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>What Can Lucille Do?</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="icon">❓</div>
+                <h3>Answer Questions</h3>
+                <p>From "what's the capital of Mongolia" to "explain this medical bill to me."</p>
+            </div>
+            <div class="feature">
+                <div class="icon">⏰</div>
+                <h3>Set Reminders</h3>
+                <p>"Remind me to take my meds at 9 AM" — and she will.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🍳</div>
+                <h3>Recipes &amp; Lists</h3>
+                <p>Tell her what's in your fridge and get dinner ideas with a shopping list.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">💭</div>
+                <h3>Just Chat</h3>
+                <p>Sometimes you just want someone to talk to. That's okay too.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Simple Pricing</h2>
+        <div class="pricing">
+            <p class="price">Starting at $5/month</p>
+            <p class="note">Unlimited messages. No hidden fees. Cancel anytime.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Privacy &amp; Your Data</h2>
+        <div class="privacy-box">
+            <p><strong>We built Lucille with privacy first.</strong></p>
+            <ul style="margin-top: 12px; margin-left: 20px;">
+                <li>AI runs on local hardware — not third-party cloud APIs</li>
+                <li>Your conversations are yours alone — never shared, never sold</li>
+                <li>Messages auto-delete after 30 days</li>
+                <li>Text DELETE MY DATA anytime for immediate removal</li>
+                <li>Standard SMS rates from your carrier may apply</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <nav>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="mailto:support@lucille-assistant.ai">Contact</a>
+        </nav>
+        <p>&copy; 2026 Lucille. Built in Minnesota.</p>
+    </footer>
+</body>
+</html>
