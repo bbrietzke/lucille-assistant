@@ -13,17 +13,23 @@
             line-height: 1.6;
         }
         .hero {
-            background: linear-gradient(135deg, #e8835a 0%, #d45d7a 50%, #8e5aad 100%);
-            color: white;
-            padding: 80px 20px;
+            background: #f0ece6;
+            color: #1a1a2e;
+            padding: 60px 20px 80px;
             text-align: center;
         }
-        .hero h1 { font-size: 3rem; margin-bottom: 16px; letter-spacing: -1px; }
-        .hero .tagline { font-size: 1.4rem; opacity: 0.92; margin-bottom: 32px; }
+        .hero img.logo {
+            max-width: 480px;
+            width: 90%;
+            height: auto;
+            margin-bottom: 24px;
+        }
+        .hero h1 { display: none; }
+        .hero .tagline { font-size: 1.4rem; opacity: 0.85; margin-bottom: 32px; color: #1a1a2e; }
         .hero .cta {
             display: inline-block;
-            background: white;
-            color: #d45d7a;
+            background: #1a1a2e;
+            color: #f0ece6;
             padding: 16px 40px;
             border-radius: 50px;
             font-size: 1.2rem;
@@ -98,6 +104,7 @@
 </head>
 <body>
     <div class="hero">
+        <img src="logo.png" alt="Lucille — Personal Assistant" class="logo">
         <h1>💡 Lucille</h1>
         <p class="tagline">Your AI assistant, one text away.<br>No app. No login. Just send a message.</p>
         <a href="#how" class="cta">See How It Works</a>
